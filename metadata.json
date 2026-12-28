@@ -1,0 +1,6 @@
+{
+  "name": "Chhattisgarh – The Real Village Life",
+  "description": "An open-world 3D adventure and Indian village life simulation set in Chhattisgarh, featuring Bastar forests, Chitrakote Waterfall, Sirpur ruins, authentic mud and khaprail houses, rice farming, living villages, dynamic monsoon weather, and nine drivable vehicles.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
